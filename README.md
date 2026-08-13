@@ -1,4 +1,4 @@
-# 🌍 GlobeSwipe — Countries Slider UI 🎴✨
+# 🌍 WorldVista — Countries Slider UI 🎴✨
 
 <p align="center">
   <img src="https://media.istockphoto.com/id/1502547874/vector/travel-to-world-on-banner-background-landscape-template-tourism-cards-road-trip-vacation-as.jpg?s=612x612&w=0&k=20&c=F-Rk863en4EVmErSk0iHlGB4lP_Uhazy77isXRlSD1Q=" />
@@ -22,7 +22,7 @@
 ---
 
 ## 📋 Overview 📖
-**GlobeSwipe** is a visually immersive **countries slider UI** that showcases **32 countries** in a modern reel-style card interface.  
+**WorldVista** is a visually immersive **countries slider UI** that showcases **32 countries** in a modern reel-style card interface.  
 
 ✨ Focused on:
 - 🎨 Clean UI/UX  
@@ -79,12 +79,12 @@ This project was built to:
 ---
 
 ## 🌐 Live Demo 🌍
-👉 https://muhmmmadirtizakhan.github.io/GlobeSwipe/
+👉 dooainam05.github.io/WorldVista/
 
 ---
 
 ## 👨‍💻 Author 🧑‍🚀
-**Muhammad Irtiza Khan**
+**Dua Enam**
 
 ---
 
